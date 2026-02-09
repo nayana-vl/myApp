@@ -1,0 +1,28 @@
+@if (!isAccepted) {
+  <div class="container">
+    <img src="../assets/dudu-give-flowers-bubu.gif" alt="Asking bear" class="bear-img">
+    
+    <h1>Will you be my Valentine💗?</h1>
+    
+    <div class="buttons">
+      <button 
+        class="yes-btn" 
+        [style.transform]="'scale(' + yesButtonSize + ')'" 
+        (click)="onYesClick()">
+        Yes
+      </button>
+      
+      <button 
+        class="no-btn" 
+        (click)="onNoClick()">
+        {{ noButtonText }}
+      </button>
+    </div>
+  </div>
+} @else {
+  <div class="container">
+    <img src="../assets/Okay-bebu.gif" alt="Happy bears" class="bear-img">
+    <h1>Ok yay!!!</h1>
+    <h3>!!!...LOVE YOU💕...!!!</h3>
+  </div>
+}
